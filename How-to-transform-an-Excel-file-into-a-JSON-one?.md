@@ -12,7 +12,7 @@
 
 `npm install excel-as-json --save-dev`
 
-* Change directory to the one where the Excel file where 'excel-to-json.js' is located together with data.xlsx
+* Change directory to the one where the file 'excel-to-json.js' is located together with data.xlsx
 * Execute 'excel-to-json.js'
 
 `node .\excel-to-json.js`
